@@ -1,6 +1,6 @@
 /* 설치형 웹앱: 화면 파일을 보관해 빨리 열리게 한다. 예약 자료(구글 서버)는 보관하지 않는다.
    파일을 고치면 VERSION 숫자를 올린다. */
-const VERSION = 'rsv-v1';   // v1: 첫 버전
+const VERSION = 'rsv-v2';   // v2: 화면 디자인 새로 (청록 시간표)
 const FILES = [
   './', './index.html', './styles.css', './manifest.webmanifest', './config.js',
   './js/core.js', './js/api.js', './js/app.js',
